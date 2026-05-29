@@ -1,0 +1,23 @@
+.app {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #1a0f1f 0%, #2a1a3a 100%);
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .main-content {
+    flex: 1;
+  }
+}
